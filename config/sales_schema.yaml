@@ -1,0 +1,19 @@
+table: sales
+columns:
+  - name: order_id
+    type: int
+    nullable: false
+
+  - name: region
+    type: string
+    nullable: false
+    allowed: [London, Leeds, York]
+
+  - name: amount
+    type: float
+    nullable: false
+    min: 0
+
+  - name: order_date
+    type: date
+    nullable: false
