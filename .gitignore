@@ -20,5 +20,24 @@ __pycache__/
 Thumbs.db
 
 # Data - keep the folder, ignore the contents
-data/*
-!data/.gitkeep
+# data/*
+# !data/.gitkeep
+
+# Data — track structure and sample input, ignore outputs
+data/quarantine/*
+!data/quarantine/.gitkeep
+logs/
+*.log
+
+# Environment / secrets
+.env
+*.env
+config/*_local.yaml
+credentials.json
+
+# Databases (if you use SQLite later)
+*.db
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
